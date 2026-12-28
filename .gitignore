@@ -1,2 +1,11 @@
 .venv/
 tmp/
+
+# Fichiers générés par les notebooks
+dataset/export.csv
+*.npy
+*.npz
+*.tflite
+bad_model.c
+model_float.c
+model_data.cc
