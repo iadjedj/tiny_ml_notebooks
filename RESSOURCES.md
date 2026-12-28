@@ -36,7 +36,7 @@ Ressources rassemblées pour la formation : visualisation et fondamentaux du mac
 - [Cours CNN — FIDLE (CNRS)](https://fidle.cnrs.fr/w3/archives/2023-2024/07-CNN.html) — Support de cours sur les réseaux de neurones convolutifs.
 - [Notebooks FIDLE](https://www.gricad-gitlab.univ-grenoble-alpes.fr/karkars/fidle) — Notebooks d'accompagnement du cours FIDLE.
 - [Image Kernels (Setosa)](https://setosa.io/ev/image-kernels/) — Démonstration visuelle de l'effet des noyaux de convolution sur une image.
-- [Mel-Frequency Cepstrum (Wikipédia)](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) — Les MFCC, alternative à la FFT pour représenter un signal audio en entrée d'un modèle.
+- [Mel-Frequency Cepstrum (Wikipédia)](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) — Les MFCC, calculés à partir d'une FFT, sont une représentation compacte pour présenter un signal audio en entrée d'un modèle.
 
 ## Cours et parcours TinyML et Edge AI
 
@@ -105,7 +105,7 @@ emlearn permet de créer et d'entraîner un modèle (relativement simple) en Pyt
 Données MPU6050 (accéléromètre / gyroscope) sur Kaggle :
 
 - [AirDigit — notebook TF Lite / Keras](https://www.kaggle.com/code/rkuo2000/tinyml-airdigit/notebook) — Reconnaissance de chiffres tracés en l'air, avec le [code ESP d'inférence](https://github.com/rkuo2000/Arduino/blob/master/examples/TinyML/TinyML_AirDigit/TinyML_AirDigit.ino).
-- [Air-Writing Gestures A–Z et 0–9 (ESP32 + MPU6050)](https://www.kaggle.com/datasets/dinesh9890/air-writing-gestures-a-z-and-0-9-esp32-mpu-6050) — Jeu de données de gestes d'écriture, avec un [script d'augmentation de données](https://github.com/Dinesh99673/gesture-ai/blob/main/src/augment_data.py) intéressant.
+- [Air-Writing Gestures A–Z et 0–9 (ESP32 + MPU6050)](https://www.kaggle.com/datasets/dinesh9890/air-writing-gestures-a-z-and-0-9-esp32-mpu-6050) — Jeu de données de gestes d'écriture.
 
 ## Outils
 
@@ -118,12 +118,12 @@ Données MPU6050 (accéléromètre / gyroscope) sur Kaggle :
 
 - [XIAO ESP32-S3 Sense (arXiv, avril 2026)](https://arxiv.org/abs/2604.22834) — Démo 100% dans le navigateur pour la récolte de données/entrainement/inférence d'un modèle de CV sur ESP32S3 (accessible [ici](https://webmcu-ai.github.io/webmcu-vision-web/index.html))
 - [emlearn appliqué au bétail (Virginia Tech)](https://vtechworks.lib.vt.edu/server/api/core/bitstreams/f04738cb-a715-44a7-bc60-57ffdbdbcb00/content) — Article de recherche s'appuyant sur emlearn.
-- [Exemple ECG (PubMad)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12031393/) — Article cité en formation sur l'utilisation d'un ECG + Arduino Nano
+- [Exemple ECG (PubMed)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12031393/) — Article cité en formation sur l'utilisation d'un ECG + Arduino Nano
 - [Github par le créateur d'emlearn](https://github.com/jonnor/embeddedml/tree/master) - Notes sur le TinyML (listes de projets,  d'outils, de cours, etc.)
 - Reviews du domaine (articles) :
   - Alharthi, Shahad, Muhammad Rashid, et Malak Aljabri. 2026. « [TinyML in Industrial IoT: A Systematic Review of Applications, System Components, and Methodologies](https://doi.org/10.3390/s26082550) ». Sensors 26 (8): 2550.
   - Capogrosso, Luigi, Federico Cunico, Dong Seon Cheng, Franco Fummi, et Marco Cristani. 2023. « [A Machine Learning-Oriented Survey on Tiny Machine Learning](https://doi.org/10.48550/arXiv.2309.11932) ». Version 2. Prépublication, arXiv. https://doi.org/10.48550/ARXIV.2309.11932.
-  - Elhanashi, Abdussalam, Pierpaolo Dini, Sergio Saponara, et Qinghe Zheng. 2024. « [Advancements in TinyML: Applications, Limitations, and Impact on IoT Devices]((https://doi.org/10.3390/electronics13173562)) ». Electronics 13 (17): 3562. https://doi.org/10.3390/electronics13173562.
+  - Elhanashi, Abdussalam, Pierpaolo Dini, Sergio Saponara, et Qinghe Zheng. 2024. « [Advancements in TinyML: Applications, Limitations, and Impact on IoT Devices](https://doi.org/10.3390/electronics13173562) ». Electronics 13 (17): 3562. https://doi.org/10.3390/electronics13173562.
 
 ## Pour aller plus loin
 
