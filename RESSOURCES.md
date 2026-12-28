@@ -85,7 +85,7 @@ emlearn permet de créer et d'entraîner un modèle (relativement simple) en Pyt
 - [ST Edge AI / Cube AI](https://www.st.com/en/development-tools/stedgeai-cubeai.html) — Outil de déploiement de modèles sur STM32.
   > [X-CUBE-AI](https://www.st.com/en/embedded-software/x-cube-ai.html) est l'ancien outil (statut NRND).
 - [Créer un projet dans STM32Cube AI Studio](https://wiki.st.com/stm32mcu/wiki/AI:Creating_a_project_in_STM32Cube_AI_Studio) — Guide pas à pas.
-- [Opérateurs ONNX supportés](https://stedgeai-dc.st.com/assets/embedded-docs/supported_ops_onnx.html) — Référence des opérateurs pris en charge.
+- [Opérateurs ONNX supportés](https://dev.st.com/edge-ai-docs/st-edge-ai-core/4.1.0/en/docs/user-manual/core-supported-ops-onnx.html) — Référence des opérateurs pris en charge.
 
 ### NXP
 
